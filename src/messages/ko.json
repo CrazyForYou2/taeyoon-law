@@ -1,0 +1,20 @@
+{
+  "brand": {
+    "name": "법률사무소 태윤",
+    "slogan": "복잡한 분쟁의 끝, 명쾌한 전략의 시작",
+    "description": "공정거래, 기업자문, 송무, 공공조달을 다루는 가상의 법률사무소 태윤 포트폴리오입니다."
+  },
+  "meta": {
+    "practice": "전문분야",
+    "professionals": "구성원",
+    "insights": "태윤 소식",
+    "about": "태윤 소개",
+    "location": "오시는 길",
+    "careers": "인재채용",
+    "contact": "상담 신청",
+    "search": "통합 검색",
+    "legal": "법적고지",
+    "disclaimer": "면책공고",
+    "privacy": "개인정보 처리방침"
+  }
+}

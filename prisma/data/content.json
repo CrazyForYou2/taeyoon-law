@@ -1,0 +1,1163 @@
+{
+  "practices": [
+    {
+      "slug": "fair-trade",
+      "order": 1,
+      "titleKo": "공정거래",
+      "titleEn": "Fair Trade",
+      "subtitleKo": "조사 첫날부터 판결까지",
+      "subtitleEn": "From the first day to judgment",
+      "summaryKo": "부당공동행위, 시장지배적 지위 남용, 하도급과 가맹 분쟁까지 조사 개시 단계부터 함께합니다. 자료 제출과 진술, 심의와 취소소송이 하나의 논리로 이어지도록 설계합니다.",
+      "summaryEn": "We act from the first day of an investigation in cartel, dominance, subcontracting and franchise matters, so that submissions, hearings and any later court challenge follow one consistent argument.",
+      "overviewKo": "공정거래 사건은 현장조사 첫날의 대응이 심의와 소송까지 이어집니다. 태윤은 조사 통지를 받은 시점부터 사실관계와 경제분석, 법리를 한 팀에서 정리해 단계가 바뀌어도 주장이 흔들리지 않게 합니다.\n\n규제기관 실무를 경험한 전문위원이 자료의 의미를 먼저 읽고, 변호사가 이를 다툴 수 있는 쟁점으로 바꿉니다. 사건이 끝난 뒤에는 같은 위험이 반복되지 않도록 거래 관행과 내부 지침을 함께 고칩니다.",
+      "overviewEn": "In competition matters, what happens on the first day of a dawn raid shapes the hearing and the litigation that follow. Taeyoon brings facts, economics and law into one team from the moment notice arrives, so the argument holds at every stage.\n\nAdvisers with regulatory experience read the documents first, and our attorneys turn that reading into issues that can be contested. When a case closes, we help revise trading practices and internal policies so the same risk does not return.",
+      "subItemsKo": [
+        {
+          "title": "부당공동행위",
+          "description": "현장조사 대응, 자진신고 검토, 과징금 취소소송"
+        },
+        {
+          "title": "시장지배적 지위 남용",
+          "description": "시장획정, 경제분석, 플랫폼 거래 관행 검토"
+        },
+        {
+          "title": "하도급·가맹·유통",
+          "description": "대금 감액, 기술자료, 직권조사와 분쟁조정"
+        },
+        {
+          "title": "기업결합 신고",
+          "description": "신고 의무 판단, 경쟁제한성 의견서"
+        },
+        {
+          "title": "컴플라이언스",
+          "description": "CP 도입과 운영, 임직원 교육, 모의 현장조사"
+        }
+      ],
+      "subItemsEn": [
+        {
+          "title": "Cartels",
+          "description": "Dawn raids, leniency review, surcharge appeals"
+        },
+        {
+          "title": "Abuse of dominance",
+          "description": "Market definition, economic analysis, platform practices"
+        },
+        {
+          "title": "Subcontracting & franchise",
+          "description": "Price reductions, technical data, ex officio probes"
+        },
+        {
+          "title": "Merger filings",
+          "description": "Filing analysis, competitive effects opinions"
+        },
+        {
+          "title": "Compliance",
+          "description": "Programme design, training, mock dawn raids"
+        }
+      ],
+      "heroImage": "/images/practices/fair-trade.jpg",
+      "coverImage": "/images/practices/fair-trade.jpg"
+    },
+    {
+      "slug": "corporate",
+      "order": 2,
+      "titleKo": "기업자문",
+      "titleEn": "Corporate Advisory",
+      "subtitleKo": "결정을 돕는 자문",
+      "subtitleEn": "Advice that supports decisions",
+      "summaryKo": "계약 한 줄의 의미부터 지분 거래와 지배구조까지, 의사결정에 필요한 판단을 제때 드립니다. 할 수 없는 이유보다 할 수 있는 구조를 먼저 찾습니다.",
+      "summaryEn": "From a single contract clause to share deals and governance, we give decision-makers a clear view in time to use it. We look first for the structure that works, not the reason it cannot.",
+      "overviewKo": "경영 판단에는 기한이 있습니다. 태윤은 긴 의견서보다 먼저 결론과 선택지를 드리고, 각 선택지에 따르는 위험의 크기를 구분해 설명합니다.\n\n인수합병과 투자, 주주 간 관계, 일상 계약과 개인정보까지 회사의 사정을 아는 담당 변호사가 계속 맡습니다. 분쟁이 예상되는 조항은 송무 변호사가 계약 단계에서 함께 검토합니다.",
+      "overviewEn": "Business decisions come with deadlines. We give you the conclusion and the options before the long memorandum, and separate the serious risks from the manageable ones.\n\nOne attorney who knows your company stays with you across M&A, investment, shareholder relations, everyday contracts and privacy. Clauses likely to be disputed are reviewed by our litigators before you sign.",
+      "subItemsKo": [
+        {
+          "title": "인수합병·투자",
+          "description": "실사, 거래구조 설계, 계약 협상과 종결"
+        },
+        {
+          "title": "지배구조·주주관계",
+          "description": "주주총회, 이사회 운영, 주주간계약"
+        },
+        {
+          "title": "계약 자문",
+          "description": "공급, 용역, 라이선스 계약 작성과 검토"
+        },
+        {
+          "title": "개인정보·데이터",
+          "description": "처리방침, 위탁과 국외이전, 유출 사고 대응"
+        },
+        {
+          "title": "인사·노무",
+          "description": "취업규칙, 징계와 해고, 경업금지 약정"
+        }
+      ],
+      "subItemsEn": [
+        {
+          "title": "M&A and investment",
+          "description": "Due diligence, deal structure, negotiation, closing"
+        },
+        {
+          "title": "Governance & shareholders",
+          "description": "General meetings, boards, shareholder agreements"
+        },
+        {
+          "title": "Commercial contracts",
+          "description": "Supply, services and licence agreements"
+        },
+        {
+          "title": "Privacy & data",
+          "description": "Policies, processors, transfers, breach response"
+        },
+        {
+          "title": "Employment",
+          "description": "Work rules, discipline, restrictive covenants"
+        }
+      ],
+      "heroImage": "/images/practices/corporate.jpg",
+      "coverImage": "/images/practices/corporate.jpg"
+    },
+    {
+      "slug": "litigation",
+      "order": 3,
+      "titleKo": "송무",
+      "titleEn": "Dispute Resolution",
+      "subtitleKo": "질문을 하나로 좁히는 소송",
+      "subtitleEn": "Litigation narrowed to one question",
+      "summaryKo": "기업 간 손해배상과 경영권 분쟁, 행정소송과 가처분을 수행합니다. 기록을 끝까지 읽고, 재판부가 판단해야 할 질문을 하나로 좁히는 데 집중합니다.",
+      "summaryEn": "We handle commercial damages, control disputes, administrative litigation and injunctions. We read the record to the end and narrow the case to the one question the court has to decide.",
+      "overviewKo": "복잡한 사건일수록 다툴 것과 다투지 않을 것을 나누는 일이 먼저입니다. 태윤은 소를 제기하기 전에 상대방의 가장 강한 주장을 직접 써 보고, 그 주장이 무너지는 지점에서 전략을 세웁니다.\n\n가처분과 본안, 행정사건과 민사사건이 함께 진행될 때에는 한 팀이 전체 일정을 관리합니다. 판결 이후의 집행과 협상까지 고려해 분쟁을 끝낼 시점을 함께 정합니다.",
+      "overviewEn": "The more complex the dispute, the sooner you must decide what not to argue. Before filing, we draft the other side’s strongest case ourselves and build our strategy where it breaks.\n\nWhen injunctions, main proceedings, administrative and civil actions run side by side, one team manages the full timetable. We plan for enforcement and settlement too, and decide with you when to end the dispute.",
+      "subItemsKo": [
+        {
+          "title": "기업 간 손해배상",
+          "description": "계약 위반, 불법행위, 담합 손해배상"
+        },
+        {
+          "title": "경영권·주주 분쟁",
+          "description": "의결권 가처분, 주주총회 결의 효력 다툼"
+        },
+        {
+          "title": "행정소송",
+          "description": "처분 취소소송, 집행정지, 행정심판"
+        },
+        {
+          "title": "가압류·가처분",
+          "description": "채권 보전, 영업금지, 자료 보전 신청"
+        },
+        {
+          "title": "중재·조정",
+          "description": "국내 중재, 법원 조정, 합의 전략 수립"
+        }
+      ],
+      "subItemsEn": [
+        {
+          "title": "Commercial damages",
+          "description": "Contract, tort and cartel damages"
+        },
+        {
+          "title": "Control disputes",
+          "description": "Voting injunctions, challenges to resolutions"
+        },
+        {
+          "title": "Administrative litigation",
+          "description": "Annulment actions, stays, administrative appeals"
+        },
+        {
+          "title": "Interim relief",
+          "description": "Asset preservation, injunctions, evidence orders"
+        },
+        {
+          "title": "Arbitration & mediation",
+          "description": "Domestic arbitration, court mediation, settlement"
+        }
+      ],
+      "heroImage": "/images/practices/litigation.jpg",
+      "coverImage": "/images/practices/litigation.jpg"
+    },
+    {
+      "slug": "public-procurement",
+      "order": 4,
+      "titleKo": "공공조달",
+      "titleEn": "Public Procurement",
+      "subtitleKo": "입찰에서 이행까지",
+      "subtitleEn": "From tender to performance",
+      "summaryKo": "입찰 참가부터 계약 이행, 부정당업자 제재와 계약금액 조정까지 조달의 전 과정을 다룹니다. 제재 처분은 집행정지의 시간표부터 세웁니다.",
+      "summaryEn": "We cover procurement end to end: bidding, performance, debarment and price adjustment. When a sanction lands, we start with the timetable for a stay of execution.",
+      "overviewKo": "공공계약은 일반 계약과 다른 규칙으로 움직입니다. 입찰공고의 문구, 계약특수조건, 발주기관의 내부 기준이 모두 결과를 바꿀 수 있어 처음부터 조달 실무를 아는 사람이 보아야 합니다.\n\n부정당업자 제재는 처분서를 받은 날부터 매출에 영향을 줍니다. 태윤은 의견제출과 집행정지, 본안소송을 미리 하나의 일정으로 준비해 입찰 공백을 줄이는 데 집중합니다.",
+      "overviewEn": "Public contracts run on their own rules. The wording of a tender notice, special conditions and agency guidelines can all change the outcome, so the file needs someone who knows procurement from the start.\n\nA debarment order affects revenue from the day it is served. We prepare the written opinion, the stay application and the main action as one schedule, to keep any gap in bidding as short as possible.",
+      "subItemsKo": [
+        {
+          "title": "입찰·낙찰 분쟁",
+          "description": "낙찰자 지위 확인, 입찰절차 정지 가처분"
+        },
+        {
+          "title": "부정당업자 제재",
+          "description": "의견제출, 집행정지, 제재처분 취소소송"
+        },
+        {
+          "title": "계약금액 조정",
+          "description": "물가변동, 설계변경, 공기연장 간접비"
+        },
+        {
+          "title": "지체상금·이행보증",
+          "description": "지체일수 산정, 감액 청구, 보증 분쟁"
+        },
+        {
+          "title": "우수제품·직접생산",
+          "description": "인증 취소 대응, 직접생산 확인 조사"
+        }
+      ],
+      "subItemsEn": [
+        {
+          "title": "Bid disputes",
+          "description": "Award challenges, injunctions against tenders"
+        },
+        {
+          "title": "Debarment",
+          "description": "Written opinions, stays, annulment actions"
+        },
+        {
+          "title": "Price adjustment",
+          "description": "Inflation, design changes, prolongation costs"
+        },
+        {
+          "title": "Liquidated damages",
+          "description": "Delay analysis, reductions, bond disputes"
+        },
+        {
+          "title": "Product certification",
+          "description": "Revocation defence, direct production checks"
+        }
+      ],
+      "heroImage": "/images/practices/public-procurement.jpg",
+      "coverImage": "/images/practices/public-procurement.jpg"
+    }
+  ],
+  "members": [
+    {
+      "slug": "taeyoon-kang",
+      "nameKo": "강태윤",
+      "nameEn": "Taeyoon Kang",
+      "roleType": "LAWYER",
+      "positionKo": "대표변호사",
+      "positionEn": "Managing Partner",
+      "email": "kang.taeyoon@taeyoonlaw.example",
+      "directTel": "02-6000-1001",
+      "photoUrl": "/images/members/taeyoon-kang.jpg",
+      "bioKo": "공정거래 조사와 과징금 취소소송을 20년 가까이 맡아 왔습니다. 사건의 첫 회의에서 최종 변론의 목차를 먼저 쓰는 변호사입니다.",
+      "bioEn": "Has spent nearly two decades on competition investigations and surcharge appeals. He drafts the outline of the closing argument at the first meeting.",
+      "educationKo": [
+        "2003 ○○대학교 법과대학 졸업",
+        "2012 ○○대학교 대학원 법학석사(경제법)"
+      ],
+      "educationEn": [
+        "2003 LL.B., ○○ University",
+        "2012 LL.M. in Economic Law, ○○ University"
+      ],
+      "careerKo": [
+        "2016–현재 법률사무소 태윤 대표변호사",
+        "2008–2016 대형 법무법인 공정거래팀 변호사"
+      ],
+      "careerEn": [
+        "2016–present Managing Partner, Taeyoon Law",
+        "2008–2016 Attorney, competition team at a major law firm"
+      ],
+      "qualificationsKo": [
+        "2006 변호사 자격 취득"
+      ],
+      "qualificationsEn": [
+        "2006 Admitted to the Korean Bar"
+      ],
+      "order": 1,
+      "practices": [
+        "fair-trade",
+        "litigation"
+      ]
+    },
+    {
+      "slug": "jiwon-seo",
+      "nameKo": "서지원",
+      "nameEn": "Jiwon Seo",
+      "roleType": "LAWYER",
+      "positionKo": "대표변호사",
+      "positionEn": "Managing Partner",
+      "email": "seo.jiwon@taeyoonlaw.example",
+      "directTel": "02-6000-1002",
+      "photoUrl": "/images/members/jiwon-seo.jpg",
+      "bioKo": "제조와 인프라 기업의 투자, 지분 거래와 공공계약을 자문합니다. 복잡한 거래를 한 장의 구조도로 설명하는 일을 중요하게 생각합니다.",
+      "bioEn": "Advises manufacturing and infrastructure companies on investment, share deals and public contracts. She believes a complex deal should fit on one page.",
+      "educationKo": [
+        "2004 ○○대학교 경영학과 졸업",
+        "2014 해외 ○○ 로스쿨 법학석사(LL.M.)"
+      ],
+      "educationEn": [
+        "2004 B.B.A., ○○ University",
+        "2014 LL.M., ○○ Law School"
+      ],
+      "careerKo": [
+        "2016–현재 법률사무소 태윤 대표변호사",
+        "2009–2016 제조 기업 사내변호사 및 법무팀장"
+      ],
+      "careerEn": [
+        "2016–present Managing Partner, Taeyoon Law",
+        "2009–2016 In-house counsel and head of legal, manufacturing"
+      ],
+      "qualificationsKo": [
+        "2007 변호사 자격 취득"
+      ],
+      "qualificationsEn": [
+        "2007 Admitted to the Korean Bar"
+      ],
+      "order": 2,
+      "practices": [
+        "corporate",
+        "public-procurement"
+      ]
+    },
+    {
+      "slug": "minseok-park",
+      "nameKo": "박민석",
+      "nameEn": "Minseok Park",
+      "roleType": "LAWYER",
+      "positionKo": "파트너 변호사",
+      "positionEn": "Partner",
+      "email": "park.minseok@taeyoonlaw.example",
+      "directTel": "02-6000-1003",
+      "photoUrl": "/images/members/minseok-park.jpg",
+      "bioKo": "부정당업자 제재와 지체상금, 공기연장 간접비 사건을 주로 수행합니다. 발주기관과 시공사 양쪽의 언어를 모두 이해합니다.",
+      "bioEn": "Focuses on debarment, liquidated damages and prolongation claims, and speaks the language of both agencies and contractors.",
+      "educationKo": [
+        "2008 ○○대학교 토목공학과 졸업",
+        "2012 ○○대학교 법학전문대학원 졸업"
+      ],
+      "educationEn": [
+        "2008 B.S. in Civil Engineering, ○○ University",
+        "2012 J.D., ○○ University Law School"
+      ],
+      "careerKo": [
+        "2019–현재 법률사무소 태윤 파트너 변호사",
+        "2012–2019 공공기관 계약·송무 담당 변호사"
+      ],
+      "careerEn": [
+        "2019–present Partner, Taeyoon Law",
+        "2012–2019 Contracts and litigation counsel, public institution"
+      ],
+      "qualificationsKo": [
+        "2012 변호사 자격 취득"
+      ],
+      "qualificationsEn": [
+        "2012 Admitted to the Korean Bar"
+      ],
+      "order": 3,
+      "practices": [
+        "public-procurement",
+        "litigation"
+      ]
+    },
+    {
+      "slug": "hyejin-lee",
+      "nameKo": "이혜진",
+      "nameEn": "Hyejin Lee",
+      "roleType": "LAWYER",
+      "positionKo": "파트너 변호사",
+      "positionEn": "Partner",
+      "email": "lee.hyejin@taeyoonlaw.example",
+      "directTel": "02-6000-1004",
+      "photoUrl": "/images/members/hyejin-lee.jpg",
+      "bioKo": "하도급과 유통 거래, 기업결합 신고를 맡고 있습니다. 조사 대응과 거래 구조 개선을 한 번에 진행하는 방식을 선호합니다.",
+      "bioEn": "Handles subcontracting, distribution and merger filings, and prefers to fix the trading structure while the investigation is still open.",
+      "educationKo": [
+        "2009 ○○대학교 경제학과 졸업",
+        "2013 ○○대학교 법학전문대학원 졸업"
+      ],
+      "educationEn": [
+        "2009 B.A. in Economics, ○○ University",
+        "2013 J.D., ○○ University Law School"
+      ],
+      "careerKo": [
+        "2020–현재 법률사무소 태윤 파트너 변호사",
+        "2013–2020 중견 법무법인 공정거래·유통팀 변호사"
+      ],
+      "careerEn": [
+        "2020–present Partner, Taeyoon Law",
+        "2013–2020 Attorney, competition and retail team"
+      ],
+      "qualificationsKo": [
+        "2013 변호사 자격 취득"
+      ],
+      "qualificationsEn": [
+        "2013 Admitted to the Korean Bar"
+      ],
+      "order": 4,
+      "practices": [
+        "fair-trade",
+        "corporate"
+      ]
+    },
+    {
+      "slug": "dohyun-jung",
+      "nameKo": "정도현",
+      "nameEn": "Dohyun Jung",
+      "roleType": "LAWYER",
+      "positionKo": "파트너 변호사",
+      "positionEn": "Partner",
+      "email": "jung.dohyun@taeyoonlaw.example",
+      "directTel": "02-6000-1005",
+      "photoUrl": "/images/members/dohyun-jung.jpg",
+      "bioKo": "주주 간 분쟁과 기업 손해배상 소송을 수행합니다. 방대한 기록에서 재판부가 답해야 할 질문 하나를 찾아내는 데 강합니다.",
+      "bioEn": "Litigates shareholder and commercial damages cases. His strength is finding, in a very large record, the one question the court must answer.",
+      "educationKo": [
+        "2007 ○○대학교 법과대학 졸업"
+      ],
+      "educationEn": [
+        "2007 LL.B., ○○ University"
+      ],
+      "careerKo": [
+        "2021–현재 법률사무소 태윤 파트너 변호사",
+        "2011–2021 기업 송무 전문 법무법인 변호사"
+      ],
+      "careerEn": [
+        "2021–present Partner, Taeyoon Law",
+        "2011–2021 Attorney, commercial litigation firm"
+      ],
+      "qualificationsKo": [
+        "2011 변호사 자격 취득"
+      ],
+      "qualificationsEn": [
+        "2011 Admitted to the Korean Bar"
+      ],
+      "order": 5,
+      "practices": [
+        "litigation",
+        "corporate"
+      ]
+    },
+    {
+      "slug": "seoyeon-han",
+      "nameKo": "한서연",
+      "nameEn": "Seoyeon Han",
+      "roleType": "LAWYER",
+      "positionKo": "소속 변호사",
+      "positionEn": "Associate",
+      "email": "han.seoyeon@taeyoonlaw.example",
+      "directTel": "02-6000-1006",
+      "photoUrl": "/images/members/seoyeon-han.jpg",
+      "bioKo": "실사와 계약 검토, 개인정보 자문을 담당합니다. 현업 담당자가 바로 고쳐 쓸 수 있는 문장으로 의견을 드립니다.",
+      "bioEn": "Works on due diligence, contract review and privacy. Her comments come as wording a business team can use right away.",
+      "educationKo": [
+        "2020 ○○대학교 법학전문대학원 졸업"
+      ],
+      "educationEn": [
+        "2020 J.D., ○○ University Law School"
+      ],
+      "careerKo": [
+        "2021–현재 법률사무소 태윤 소속변호사"
+      ],
+      "careerEn": [
+        "2021–present Associate, Taeyoon Law"
+      ],
+      "qualificationsKo": [
+        "2020 변호사 자격 취득"
+      ],
+      "qualificationsEn": [
+        "2020 Admitted to the Korean Bar"
+      ],
+      "order": 6,
+      "practices": [
+        "corporate"
+      ]
+    },
+    {
+      "slug": "junho-choi",
+      "nameKo": "최준호",
+      "nameEn": "Junho Choi",
+      "roleType": "LAWYER",
+      "positionKo": "소속 변호사",
+      "positionEn": "Associate",
+      "email": "choi.junho@taeyoonlaw.example",
+      "directTel": "02-6000-1007",
+      "photoUrl": "/images/members/junho-choi.jpg",
+      "bioKo": "현장조사 대응과 하도급 사건의 사실관계 정리를 맡습니다. 거래 데이터와 이메일 기록을 시간순으로 재구성하는 작업을 이끕니다.",
+      "bioEn": "Supports dawn raids and subcontracting cases, and leads the work of rebuilding events from transaction data and email.",
+      "educationKo": [
+        "2019 ○○대학교 법학전문대학원 졸업"
+      ],
+      "educationEn": [
+        "2019 J.D., ○○ University Law School"
+      ],
+      "careerKo": [
+        "2022–현재 법률사무소 태윤 소속변호사",
+        "2019–2022 유통 기업 준법지원팀 변호사"
+      ],
+      "careerEn": [
+        "2022–present Associate, Taeyoon Law",
+        "2019–2022 Compliance counsel, retail company"
+      ],
+      "qualificationsKo": [
+        "2019 변호사 자격 취득"
+      ],
+      "qualificationsEn": [
+        "2019 Admitted to the Korean Bar"
+      ],
+      "order": 7,
+      "practices": [
+        "fair-trade"
+      ]
+    },
+    {
+      "slug": "daeun-yoon",
+      "nameKo": "윤다은",
+      "nameEn": "Daeun Yoon",
+      "roleType": "LAWYER",
+      "positionKo": "소속 변호사",
+      "positionEn": "Associate",
+      "email": "yoon.daeun@taeyoonlaw.example",
+      "directTel": "02-6000-1008",
+      "photoUrl": "/images/members/daeun-yoon.jpg",
+      "bioKo": "집행정지와 입찰 관련 가처분 등 시간이 촉박한 사건을 주로 맡습니다. 처분서를 받은 날 바로 일정표를 만드는 것으로 일을 시작합니다.",
+      "bioEn": "Takes on urgent matters such as stays of execution and tender injunctions. Her work starts with a timetable on the day the order arrives.",
+      "educationKo": [
+        "2021 ○○대학교 법학전문대학원 졸업"
+      ],
+      "educationEn": [
+        "2021 J.D., ○○ University Law School"
+      ],
+      "careerKo": [
+        "2022–현재 법률사무소 태윤 소속변호사",
+        "2021–2022 법원 재판연구원"
+      ],
+      "careerEn": [
+        "2022–present Associate, Taeyoon Law",
+        "2021–2022 Judicial law clerk"
+      ],
+      "qualificationsKo": [
+        "2021 변호사 자격 취득"
+      ],
+      "qualificationsEn": [
+        "2021 Admitted to the Korean Bar"
+      ],
+      "order": 8,
+      "practices": [
+        "litigation",
+        "public-procurement"
+      ]
+    },
+    {
+      "slug": "sungho-kim",
+      "nameKo": "김성호",
+      "nameEn": "Seongho Kim",
+      "roleType": "EXPERT",
+      "positionKo": "수석 전문위원",
+      "positionEn": "Senior Adviser",
+      "email": "kim.sungho@taeyoonlaw.example",
+      "directTel": "02-6000-1009",
+      "photoUrl": "/images/members/sungho-kim.jpg",
+      "bioKo": "규제기관에서 조사와 심사 업무를 오래 담당했습니다. 조사관이 어떤 순서로 자료를 읽는지 알고, 그 순서에 맞춰 설명 자료를 준비합니다.",
+      "bioEn": "Spent many years in investigation and review at a regulator. He knows the order in which officials read a file and prepares it accordingly.",
+      "educationKo": [
+        "1994 ○○대학교 행정학과 졸업"
+      ],
+      "educationEn": [
+        "1994 B.A. in Public Administration, ○○ University"
+      ],
+      "careerKo": [
+        "2020–현재 법률사무소 태윤 수석 전문위원",
+        "1996–2020 공정거래 분야 규제기관 근무"
+      ],
+      "careerEn": [
+        "2020–present Senior Adviser, Taeyoon Law",
+        "1996–2020 Official, competition regulator"
+      ],
+      "qualificationsKo": [
+        "2015 공정거래 컴플라이언스 강사 과정 수료"
+      ],
+      "qualificationsEn": [
+        "2015 Certified competition compliance trainer"
+      ],
+      "order": 9,
+      "practices": [
+        "fair-trade"
+      ]
+    },
+    {
+      "slug": "jaehoon-oh",
+      "nameKo": "오재훈",
+      "nameEn": "Jaehoon Oh",
+      "roleType": "EXPERT",
+      "positionKo": "수석 전문위원",
+      "positionEn": "Senior Adviser",
+      "email": "oh.jaehoon@taeyoonlaw.example",
+      "directTel": "02-6000-1010",
+      "photoUrl": "/images/members/jaehoon-oh.jpg",
+      "bioKo": "공공 발주와 계약관리 실무를 25년간 경험했습니다. 입찰공고와 계약특수조건에서 나중에 분쟁이 될 문구를 미리 짚어 드립니다.",
+      "bioEn": "Brings 25 years of public tendering and contract management, and spots the clauses in a tender that will become disputes later.",
+      "educationKo": [
+        "1995 ○○대학교 건축공학과 졸업"
+      ],
+      "educationEn": [
+        "1995 B.S. in Architectural Engineering, ○○ University"
+      ],
+      "careerKo": [
+        "2021–현재 법률사무소 태윤 수석 전문위원",
+        "1996–2021 공공 발주기관 계약·기술심사 담당"
+      ],
+      "careerEn": [
+        "2021–present Senior Adviser, Taeyoon Law",
+        "1996–2021 Contracts and technical evaluation, public agency"
+      ],
+      "qualificationsKo": [
+        "2004 원가분석 관련 자격 취득"
+      ],
+      "qualificationsEn": [
+        "2004 Certified in cost analysis"
+      ],
+      "order": 10,
+      "practices": [
+        "public-procurement"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "slug": "building-materials-cartel-surcharge-annulled",
+      "category": "CASE",
+      "titleKo": "건설자재 부당공동행위 과징금 42억 원 취소소송 전부 승소",
+      "titleEn": "Full win: KRW 4.2 billion cartel surcharge on a building materials maker annulled",
+      "excerptKo": "가격 인상 시기가 비슷했다는 사정만으로는 합의를 인정할 수 없다는 점을 거래 데이터와 원가 자료로 입증했습니다.",
+      "excerptEn": "Transaction and cost data showed that similar timing of price increases was not, by itself, proof of an agreement.",
+      "bodyKo": "## 사건 개요\n\n의뢰인은 건설자재를 만드는 중견기업입니다. 경쟁사들과 비슷한 시기에 판매가격을 올렸다는 이유로 부당공동행위 판단을 받고 42억 원의 과징금을 부과받았습니다. 의뢰인은 원재료 가격이 급등해 각자 가격을 올렸을 뿐이라고 설명했지만, 심의 단계에서는 받아들여지지 않았습니다.\n\n## 쟁점과 전략\n\n태윤은 4년 치 출고 데이터와 원재료 매입 단가를 월 단위로 대조했습니다. 의뢰인의 인상 시점은 경쟁사 모임이 아니라 원재료 계약 갱신일과 일치했습니다. 모임 참석자의 메모도 가격이 아닌 납품 규격에 관한 것이라는 점을 작성 순서대로 재구성해 제시했습니다.\n\n## 결과와 의의\n\n법원은 합의가 있었다고 인정하기 어렵다고 보아 과징금 납부명령을 전부 취소했습니다. 외형상 가격이 같이 움직인 사건에서 독자적인 가격 결정 과정을 객관적 자료로 설명하는 일이 얼마나 중요한지 보여 준 사례입니다.",
+      "bodyEn": "## Background\n\nOur client, a mid-sized building materials manufacturer, was fined KRW 4.2 billion after raising prices at about the same time as its competitors. It explained that soaring raw material costs had driven its own decision, but the agency was not persuaded.\n\n## Issues and strategy\n\nWe compared four years of shipment data with monthly raw material prices. The client’s increases matched the renewal dates of its supply contracts, not the dates of industry meetings. We also rebuilt the sequence of meeting notes to show that they concerned delivery specifications, not price.\n\n## Outcome\n\nThe court held that an agreement could not be established and annulled the surcharge order in full. The case shows how much depends on proving an independent pricing process with objective records.",
+      "publishedAt": "2026-12-18T09:00:00+09:00",
+      "isFeatured": true,
+      "practices": [
+        "fair-trade",
+        "litigation"
+      ],
+      "members": [
+        "taeyoon-kang",
+        "junho-choi",
+        "sungho-kim"
+      ]
+    },
+    {
+      "slug": "it-integrator-debarment-stay-granted",
+      "category": "CASE",
+      "titleKo": "대형 IT 시스템 구축사 부정당업자 6개월 제재 집행정지 인용",
+      "titleEn": "Stay granted: six-month debarment of a major IT systems integrator suspended",
+      "excerptKo": "처분서를 받은 다음 날 집행정지를 신청해 진행 중이던 입찰 3건의 참가 자격을 지켰습니다.",
+      "excerptEn": "We applied for a stay the day after the order arrived and preserved eligibility for three live tenders.",
+      "bodyKo": "## 사건 개요\n\n공공기관 차세대 시스템을 구축하던 의뢰인은 일부 과업의 완료가 늦었다는 이유로 6개월간 입찰참가자격 제한 처분을 받았습니다. 매출의 절반 이상이 공공사업에서 나오는 회사여서 처분이 그대로 시행되면 회복하기 어려운 손해가 예상되었습니다.\n\n## 쟁점과 전략\n\n의견제출 단계에서 집행정지 신청서의 초안을 함께 준비했습니다. 처분이 시행될 경우 참가할 수 없게 되는 입찰 목록과 투입 인력의 고용 문제를 수치로 정리했고, 지연의 상당 부분이 발주기관의 요구사항 변경에서 비롯되었다는 점을 회의록으로 소명했습니다.\n\n## 결과와 의의\n\n법원은 회복하기 어려운 손해를 예방할 긴급한 필요가 있다고 보아 본안 판결이 선고될 때까지 처분의 집행을 정지했습니다. 현재 본안에서 제재 사유의 존부를 다투고 있습니다.",
+      "bodyEn": "## Background\n\nWhile building a new system for a public institution, our client was barred from public tenders for six months because part of the work was late. More than half of its revenue came from public projects, so immediate enforcement threatened lasting harm.\n\n## Issues and strategy\n\nWe drafted the stay application alongside the written opinion. We put figures on the tenders the client would miss and the jobs at stake, and used meeting minutes to show that much of the delay came from the agency’s changing requirements.\n\n## Outcome\n\nThe court found an urgent need to prevent harm that would be hard to repair and suspended the order until judgment in the main action, where the grounds for the sanction are now being contested.",
+      "publishedAt": "2026-11-29T09:00:00+09:00",
+      "isFeatured": true,
+      "practices": [
+        "public-procurement",
+        "litigation"
+      ],
+      "members": [
+        "minseok-park",
+        "daeun-yoon",
+        "jaehoon-oh"
+      ]
+    },
+    {
+      "slug": "subcontracting-technical-data-cleared",
+      "category": "CASE",
+      "titleKo": "제조업 하도급 대금 감액 및 기술자료 유용 의혹 무혐의 종결",
+      "titleEn": "Manufacturer cleared of subcontract price reduction and technical data misuse allegations",
+      "excerptKo": "대금 조정의 협의 과정과 도면의 작성 주체를 문서로 증명해 직권조사를 무혐의로 마무리했습니다.",
+      "excerptEn": "Records of price talks and proof of who authored the drawings closed the ex officio investigation with no violation found.",
+      "bodyKo": "## 사건 개요\n\n부품을 위탁 생산하는 의뢰인은 협력사 대금을 부당하게 깎고 협력사 도면을 다른 업체에 넘겼다는 의혹으로 직권조사를 받았습니다. 두 혐의 모두 인정될 경우 과징금은 물론 기존 거래처와의 관계에도 큰 영향이 예상되었습니다.\n\n## 쟁점과 전략\n\n대금 부분은 단가 인하의 근거와 협의 기록을 건별로 정리해 정당한 사유가 있었음을 설명했습니다. 도면 부분은 파일의 생성 이력과 수정 이력을 추적해 의뢰인이 직접 작성한 설계도가 출발점이었다는 점을 밝혔습니다.\n\n## 결과와 의의\n\n조사는 무혐의로 종결되었습니다. 이후 의뢰인은 태윤과 함께 기술자료 요구 절차와 단가 협의 양식을 새로 만들어 전 구매 부서에 적용했습니다.",
+      "bodyEn": "## Background\n\nA manufacturer that outsources component production was investigated for unfairly cutting a supplier’s price and passing the supplier’s drawings to another company. A finding on either count would have brought a surcharge and damaged long-standing relationships.\n\n## Issues and strategy\n\nOn price, we set out the basis and negotiation record for each reduction to show justification. On the drawings, we traced file creation and revision history to show that they began with the client’s own design.\n\n## Outcome\n\nThe case was closed with no violation found. The client then worked with us to introduce a new procedure for technical data requests and a standard form for price discussions across its purchasing teams.",
+      "publishedAt": "2026-11-12T09:00:00+09:00",
+      "isFeatured": true,
+      "practices": [
+        "fair-trade",
+        "corporate"
+      ],
+      "members": [
+        "hyejin-lee",
+        "junho-choi",
+        "sungho-kim"
+      ]
+    },
+    {
+      "slug": "manufacturer-share-acquisition-closed",
+      "category": "CASE",
+      "titleKo": "중견 제조사 경영권 지분 인수, 실사부터 거래 종결까지 자문",
+      "titleEn": "Advised on the acquisition of a controlling stake in a mid-sized manufacturer",
+      "excerptKo": "우발채무를 가격 조정 조항으로 풀고 기업결합 신고를 병행해 예정된 날짜에 거래를 마쳤습니다.",
+      "excerptEn": "We resolved contingent liabilities through a price adjustment clause and ran the merger filing in parallel to close on schedule.",
+      "bodyKo": "## 사건 개요\n\n의뢰인은 생산 설비를 확보하기 위해 중견 제조사의 지분을 인수하고자 했습니다. 실사 과정에서 환경 관련 우발채무가 발견되어 거래가 무산될 위기에 놓였습니다.\n\n## 쟁점과 전략\n\n우발채무의 최대 규모를 외부 전문가와 함께 산정한 뒤, 인수대금 일부를 예치하고 실제 부담액에 따라 정산하는 구조를 제안했습니다. 기업결합 신고는 계약 협상과 동시에 준비해 심사 기간이 전체 일정을 늦추지 않도록 했습니다.\n\n## 결과와 의의\n\n양측은 예정된 날짜에 거래를 종결했습니다. 발견된 위험을 거래를 포기할 이유가 아니라 계약으로 나눌 대상으로 다룬 사례입니다.",
+      "bodyEn": "## Background\n\nOur client wanted to secure production capacity by acquiring a mid-sized manufacturer. Due diligence uncovered contingent environmental liabilities and the deal was close to collapse.\n\n## Issues and strategy\n\nWith outside experts we estimated the maximum exposure, then proposed placing part of the price in escrow and settling it against actual cost. We prepared the merger filing during negotiations so that review would not delay closing.\n\n## Outcome\n\nThe parties closed on the planned date. The risk became something to allocate by contract rather than a reason to walk away.",
+      "publishedAt": "2026-10-21T09:00:00+09:00",
+      "isFeatured": false,
+      "practices": [
+        "corporate",
+        "fair-trade"
+      ],
+      "members": [
+        "jiwon-seo",
+        "hyejin-lee",
+        "seoyeon-han"
+      ]
+    },
+    {
+      "slug": "shareholder-agreement-appeal-won",
+      "category": "CASE",
+      "titleKo": "주주간계약 위반을 이유로 한 주식매매대금 청구, 항소심에서 승소",
+      "titleEn": "Appeal won in a share purchase price claim under a shareholders’ agreement",
+      "excerptKo": "계약서의 “중대한 위반”이 무엇을 뜻하는지 협상 당시의 수정본을 근거로 밝혀 1심 판결을 뒤집었습니다.",
+      "excerptEn": "Negotiation drafts showed what the parties meant by “material breach”, and the first-instance judgment was reversed.",
+      "bodyKo": "## 사건 개요\n\n공동 창업자 사이의 주주간계약에는 중대한 위반이 있을 때 상대방이 지분을 되살 것을 요구할 수 있는 조항이 있었습니다. 1심은 의뢰인의 행위가 중대한 위반에 해당한다고 보았습니다.\n\n## 쟁점과 전략\n\n항소심에서 처음 사건을 맡은 태윤은 계약 협상 과정에서 오간 다섯 개의 수정본을 확보했습니다. 상대방이 넓은 문구를 제안했다가 의뢰인의 요청으로 범위를 좁힌 과정이 그대로 남아 있었고, 이를 해석의 핵심 근거로 삼았습니다.\n\n## 결과와 의의\n\n항소심은 당사자들이 합의한 위반의 범위에 의뢰인의 행위가 포함되지 않는다고 판단해 1심 판결을 취소하고 청구를 기각했습니다.",
+      "bodyEn": "## Background\n\nAn agreement between co-founders allowed one party to demand a share buy-back upon a material breach. The court of first instance found that our client had committed one.\n\n## Issues and strategy\n\nInstructed on appeal, we obtained five drafts exchanged during negotiation. They showed the other side proposing broad wording and then narrowing it at our client’s request, which became the core of our interpretation.\n\n## Outcome\n\nThe appellate court held that the conduct fell outside the agreed scope of breach, reversed the judgment and dismissed the claim.",
+      "publishedAt": "2026-09-17T09:00:00+09:00",
+      "isFeatured": false,
+      "practices": [
+        "litigation",
+        "corporate"
+      ],
+      "members": [
+        "dohyun-jung",
+        "seoyeon-han"
+      ]
+    },
+    {
+      "slug": "liquidated-damages-reduced",
+      "category": "CASE",
+      "titleKo": "공공기관 물품구매 계약 지체상금 70% 감액 판결",
+      "titleEn": "Liquidated damages under a public supply contract cut by 70 percent",
+      "excerptKo": "납품 지연의 원인을 날짜별로 나누어 발주기관의 검수 지연 기간을 지체일수에서 제외했습니다.",
+      "excerptEn": "A day-by-day delay analysis removed the period caused by the agency’s own late inspection.",
+      "bodyKo": "## 사건 개요\n\n의뢰인은 공공기관에 장비를 납품하면서 기한을 넘겼다는 이유로 계약금액의 상당 부분을 지체상금으로 공제당했습니다. 의뢰인은 잔여 대금의 지급을 구하는 소를 제기했습니다.\n\n## 쟁점과 전략\n\n전체 지연 기간을 원인별로 나누어 하루 단위의 표로 만들었습니다. 규격 변경 협의와 검수 일정 지연처럼 의뢰인이 통제할 수 없었던 기간을 구분하고, 남은 기간에 대해서도 실제 손해에 비해 지체상금이 과다하다는 점을 함께 주장했습니다.\n\n## 결과와 의의\n\n법원은 지체일수의 상당 부분을 제외하고 남은 금액도 감액해, 공제된 지체상금의 70%를 돌려주라고 판결했습니다.",
+      "bodyEn": "## Background\n\nA public institution deducted a large part of the contract price as liquidated damages after our client delivered equipment late. The client sued for the balance.\n\n## Issues and strategy\n\nWe divided the delay by cause in a day-by-day table, separating the specification changes and late inspections that the client could not control. For the remainder, we argued that the amount was excessive compared with the actual loss.\n\n## Outcome\n\nThe court excluded much of the delay, reduced the rest, and ordered 70 percent of the deduction to be repaid.",
+      "publishedAt": "2026-07-08T09:00:00+09:00",
+      "isFeatured": false,
+      "practices": [
+        "public-procurement",
+        "litigation"
+      ],
+      "members": [
+        "minseok-park",
+        "daeun-yoon"
+      ]
+    },
+    {
+      "slug": "infrastructure-consortium-advice",
+      "category": "CASE",
+      "titleKo": "민관합동 인프라 사업 컨소시엄 협약 및 입찰 구조 자문",
+      "titleEn": "Consortium agreement and bid structure for a public-private infrastructure project",
+      "excerptKo": "구성원 사이의 책임 범위와 탈퇴 조건을 정리하고, 정보 교환 기준을 만들어 담합 오해의 소지를 없앴습니다.",
+      "excerptEn": "We settled liability and exit terms among members and set information-exchange rules that removed any appearance of collusion.",
+      "bodyKo": "## 사건 개요\n\n다섯 개 회사가 참여하는 컨소시엄이 대규모 인프라 사업의 입찰을 준비했습니다. 참여사 가운데 일부는 다른 사업에서 경쟁 관계에 있어 정보 교환 자체가 부담이었습니다.\n\n## 쟁점과 전략\n\n입찰공고와 사업협약안을 검토해 구성원별 책임과 지분 변동 조건을 협약서에 반영했습니다. 회의에서 다룰 수 있는 정보와 다룰 수 없는 정보를 표로 구분하고 회의록 양식을 만들어 모든 참여사가 같은 기준을 따르도록 했습니다.\n\n## 결과와 의의\n\n컨소시엄은 협약을 체결하고 기한 내에 제안서를 제출했습니다. 이때 만든 정보 교환 기준은 이후 참여사들의 다른 공동사업에도 쓰이고 있습니다.",
+      "bodyEn": "## Background\n\nFive companies formed a consortium to bid for a large infrastructure project. Some competed in other markets, which made any exchange of information sensitive.\n\n## Issues and strategy\n\nWe reviewed the tender notice and draft project agreement, then wrote liability and share transfer terms into the consortium agreement. A simple table separated what could and could not be discussed, and a common minutes template kept every member to the same standard.\n\n## Outcome\n\nThe consortium signed and submitted its proposal on time. Members have since used the same information rules in other joint projects.",
+      "publishedAt": "2026-05-20T09:00:00+09:00",
+      "isFeatured": false,
+      "practices": [
+        "public-procurement",
+        "corporate"
+      ],
+      "members": [
+        "jiwon-seo",
+        "jaehoon-oh",
+        "seoyeon-han"
+      ]
+    },
+    {
+      "slug": "tenth-anniversary-compliance-forum",
+      "category": "NEWS",
+      "titleKo": "법률사무소 태윤, 설립 10주년 기념 기업 컴플라이언스 포럼 개최",
+      "titleEn": "Taeyoon Law hosts corporate compliance forum for its tenth anniversary",
+      "excerptKo": "기업 법무·구매 담당자 80여 명과 함께 조사 대응과 내부 통제의 실무를 나누었습니다.",
+      "excerptEn": "Around 80 legal and purchasing managers joined us to discuss investigations and internal controls.",
+      "bodyKo": "법률사무소 태윤은 설립 10주년을 맞아 12월 5일 기업 컴플라이언스 포럼을 열었습니다. 행사에는 기업 법무와 구매, 준법지원 담당자 80여 명이 참석했습니다.\n\n강태윤 대표변호사는 현장조사 첫 두 시간에 해야 할 일을 주제로 발표했고, 이혜진 파트너는 하도급 거래에서 자주 놓치는 서면 관리 문제를 다루었습니다. 이어진 토론에서는 참석자들이 미리 보낸 질문에 답했습니다.\n\n서지원 대표변호사는 “지난 10년 동안 맡겨 주신 사건 하나하나가 저희의 기준이 되었다”며 “앞으로도 분쟁이 생기기 전에 찾을 수 있는 사무소가 되겠다”고 말했습니다.",
+      "bodyEn": "Taeyoon Law marked its tenth anniversary with a corporate compliance forum on 5 December. About 80 people from legal, purchasing and compliance teams attended.\n\nManaging partner Taeyoon Kang spoke on what to do in the first two hours of a dawn raid. Partner Hyejin Lee covered the written records most often missed in subcontracting. The discussion that followed answered questions sent in beforehand.\n\nManaging partner Jiwon Seo said that every matter entrusted to the firm over ten years had shaped its standards, and that she hoped clients would call before a dispute begins.",
+      "publishedAt": "2026-12-05T09:00:00+09:00",
+      "isFeatured": true,
+      "practices": [
+        "fair-trade",
+        "corporate"
+      ],
+      "members": [
+        "taeyoon-kang",
+        "jiwon-seo",
+        "hyejin-lee"
+      ]
+    },
+    {
+      "slug": "mock-dawn-raid-programme",
+      "category": "NEWS",
+      "titleKo": "기업 맞춤형 모의 현장조사 프로그램 운영 시작",
+      "titleEn": "New mock dawn raid programme for companies",
+      "excerptKo": "규제기관 경력의 전문위원과 변호사가 직접 방문해 조사 대응 절차를 점검합니다.",
+      "excerptEn": "Advisers with regulatory experience and our attorneys visit your site to test how your teams respond.",
+      "bodyKo": "태윤은 10월부터 기업을 직접 방문하는 모의 현장조사 프로그램을 운영합니다. 안내 데스크 응대부터 자료 제출, 임직원 면담까지 실제 조사와 같은 순서로 진행합니다.\n\n점검이 끝나면 부서별로 잘된 점과 고칠 점을 정리한 보고서를 드리고, 두 달 뒤 개선 여부를 다시 확인합니다. 프로그램은 김성호 수석 전문위원과 최준호 변호사가 맡습니다.",
+      "bodyEn": "From October, Taeyoon runs a mock dawn raid programme at client premises. It follows the order of a real inspection, from the front desk to document requests and staff interviews.\n\nEach department receives a report on what worked and what to change, and we return two months later to check progress. Senior adviser Seongho Kim and associate Junho Choi lead the programme.",
+      "publishedAt": "2026-10-05T09:00:00+09:00",
+      "isFeatured": false,
+      "practices": [
+        "fair-trade"
+      ],
+      "members": [
+        "sungho-kim",
+        "junho-choi"
+      ]
+    },
+    {
+      "slug": "public-procurement-team-expanded",
+      "category": "NEWS",
+      "titleKo": "공공조달 전담팀 확대 개편",
+      "titleEn": "Public procurement team expanded",
+      "excerptKo": "입찰, 계약관리, 제재 대응을 나누어 맡던 인력을 하나의 팀으로 묶었습니다.",
+      "excerptEn": "Specialists in tenders, contract management and sanctions now work as a single team.",
+      "bodyKo": "태윤은 9월 1일자로 공공조달 전담팀을 확대 개편했습니다. 박민석 파트너가 팀을 이끌고 윤다은 변호사와 오재훈 수석 전문위원이 함께합니다.\n\n새 팀은 입찰공고 검토부터 계약 이행 중 분쟁, 제재 처분 대응까지 한 담당자가 이어서 맡는 방식으로 운영합니다. 사건이 단계마다 다른 담당자에게 넘어가면서 생기던 설명의 반복을 줄이기 위한 조치입니다.",
+      "bodyEn": "Taeyoon expanded its public procurement team on 1 September. Partner Minseok Park leads the team with associate Daeun Yoon and senior adviser Jaehoon Oh.\n\nOne person now follows each matter from the tender notice through performance disputes to sanctions, so clients no longer need to explain the same facts at every stage.",
+      "publishedAt": "2026-09-01T09:00:00+09:00",
+      "isFeatured": false,
+      "practices": [
+        "public-procurement"
+      ],
+      "members": [
+        "minseok-park",
+        "daeun-yoon",
+        "jaehoon-oh"
+      ]
+    },
+    {
+      "slug": "office-relocation-seongsu",
+      "category": "NEWS",
+      "titleKo": "성동구 연무장길 태윤빌딩으로 사무소 확장 이전",
+      "titleEn": "Office moves to Taeyoon Building in Seongsu",
+      "excerptKo": "독립된 상담실 여섯 곳과 자료 열람실을 마련했습니다.",
+      "excerptEn": "The new office has six private meeting rooms and a document review room.",
+      "bodyKo": "법률사무소 태윤이 성동구 연무장길로 사무소를 옮겼습니다. 새 사무소에는 다른 방문객과 마주치지 않도록 동선을 나눈 상담실 여섯 곳과 의뢰인이 직접 기록을 볼 수 있는 자료 열람실이 있습니다.\n\n대표번호와 구성원 직통번호는 그대로 사용합니다. 자세한 교통편은 오시는 길 페이지에서 확인하실 수 있습니다.",
+      "bodyEn": "Taeyoon Law has moved to Yeonmujang-gil in Seongdong-gu. The new office has six meeting rooms with separate access routes for privacy, and a room where clients can review their case files.\n\nOur main and direct numbers have not changed. See the location page for directions.",
+      "publishedAt": "2026-06-15T09:00:00+09:00",
+      "isFeatured": false,
+      "practices": [],
+      "members": [
+        "taeyoon-kang",
+        "jiwon-seo"
+      ]
+    },
+    {
+      "slug": "pro-bono-small-suppliers",
+      "category": "NEWS",
+      "titleKo": "소규모 협력업체를 위한 하도급 계약 무료 점검 진행",
+      "titleEn": "Free subcontract reviews for small suppliers",
+      "excerptKo": "직원 20인 이하 제조업체 서른 곳의 계약서를 검토하고 개선안을 전달했습니다.",
+      "excerptEn": "We reviewed contracts for thirty manufacturers with 20 or fewer employees and suggested improvements.",
+      "bodyKo": "태윤은 올해 1분기 동안 직원 20인 이하 제조업체 서른 곳을 대상으로 하도급 계약 무료 점검을 진행했습니다. 대금 지급일이 빠져 있거나 검사 기준이 불분명한 계약이 가장 많았습니다.\n\n점검 결과를 바탕으로 만든 한 장짜리 계약 확인표는 참여 업체에 나누어 드렸습니다. 내년에도 같은 프로그램을 이어 갈 예정입니다.",
+      "bodyEn": "In the first quarter Taeyoon reviewed subcontracts free of charge for thirty manufacturers with 20 or fewer employees. Missing payment dates and unclear inspection standards were the most common problems.\n\nWe turned the findings into a one-page checklist for every participant, and plan to run the programme again next year.",
+      "publishedAt": "2026-03-02T09:00:00+09:00",
+      "isFeatured": false,
+      "practices": [
+        "fair-trade",
+        "corporate"
+      ],
+      "members": [
+        "hyejin-lee",
+        "seoyeon-han",
+        "junho-choi"
+      ]
+    },
+    {
+      "slug": "generative-ai-platform-risk-checklist",
+      "category": "PRESS",
+      "titleKo": "[기고] AI 생성형 플랫폼의 불공정거래·개인정보 리스크 점검 체크리스트",
+      "titleEn": "[Column] Generative AI platforms: a checklist for unfair trade and privacy risk",
+      "excerptKo": "서비스를 출시하기 전에 확인할 약관, 데이터 출처, 노출 기준의 세 가지 질문을 정리했습니다.",
+      "excerptEn": "Three questions to answer before launch: your terms, your data sources and your ranking criteria.",
+      "bodyKo": "생성형 AI를 붙인 플랫폼이 빠르게 늘고 있습니다. 기술은 새롭지만 분쟁이 생기는 지점은 낯설지 않습니다. 입점업체와의 약관, 학습에 쓰인 데이터, 그리고 결과를 보여 주는 순서입니다.\n\n## 첫째, 약관은 일방적이지 않은가\n\n입점업체의 콘텐츠를 학습에 쓰려면 그 범위와 기간, 거절할 방법이 분명해야 합니다. “서비스 개선을 위해 사용할 수 있다”는 한 줄로는 부족합니다.\n\n## 둘째, 데이터의 출처를 설명할 수 있는가\n\n개인정보가 포함된 자료를 학습에 썼다면 수집 목적과의 관련성, 삭제 요청에 대응할 방법을 미리 문서로 남겨야 합니다.\n\n## 셋째, 노출 기준을 공개할 수 있는가\n\n자사 상품을 먼저 추천하는 알고리즘은 공정거래 문제로 이어질 수 있습니다. 기준을 바꿀 때마다 이유와 시점을 기록해 두는 것이 가장 현실적인 대비책입니다.",
+      "bodyEn": "Platforms are adding generative AI quickly. The technology is new, but disputes arise in familiar places: seller terms, training data and the order in which results appear.\n\n## Are your terms one-sided?\n\nIf you train on sellers’ content, the scope, period and opt-out must be clear. A single line about “improving the service” is not enough.\n\n## Can you explain where the data came from?\n\nIf training data includes personal information, document in advance how it relates to the purpose of collection and how you will handle deletion requests.\n\n## Could you publish your ranking criteria?\n\nAn algorithm that recommends your own products first can raise competition concerns. Recording when and why the criteria change is the most practical safeguard.",
+      "publishedAt": "2026-12-10T09:00:00+09:00",
+      "isFeatured": true,
+      "practices": [
+        "fair-trade",
+        "corporate"
+      ],
+      "members": [
+        "hyejin-lee",
+        "seoyeon-han"
+      ]
+    },
+    {
+      "slug": "interview-litigation-strategy",
+      "category": "PRESS",
+      "titleKo": "[인터뷰] 정도현 파트너 “소송 전략은 버릴 주장을 고르는 일”",
+      "titleEn": "[Interview] Dohyun Jung: “Strategy is choosing which arguments to drop”",
+      "excerptKo": "기업 분쟁에서 쟁점을 줄이는 방법과 조기 합의를 판단하는 기준을 이야기했습니다.",
+      "excerptEn": "On narrowing the issues in corporate disputes and knowing when to settle early.",
+      "bodyKo": "정도현 파트너는 법률 전문 매체와의 인터뷰에서 기업 소송을 준비하는 방식을 소개했습니다. 그는 “주장이 열 개면 재판부는 가장 약한 것부터 본다”며 초기에 쟁점을 줄이는 과정을 강조했습니다.\n\n조기 합의에 대해서는 “이길 확률만이 아니라 이긴 뒤에 남는 관계와 비용까지 계산해야 한다”고 설명했습니다. 태윤은 소를 제기하기 전에 상대방 입장의 의견서를 먼저 작성해 의뢰인과 함께 검토하고 있습니다.",
+      "bodyEn": "In an interview with a legal publication, partner Dohyun Jung described how he prepares corporate litigation. If there are ten arguments, he said, the court will look at the weakest first, so the early work is to cut the list.\n\nOn settlement, he said clients should count not only the odds of winning but the relationships and costs that remain afterwards. Before filing, Taeyoon writes an opinion from the opponent’s side and reviews it with the client.",
+      "publishedAt": "2026-10-14T09:00:00+09:00",
+      "isFeatured": false,
+      "practices": [
+        "litigation"
+      ],
+      "members": [
+        "dohyun-jung"
+      ]
+    },
+    {
+      "slug": "column-technical-data-requests",
+      "category": "PRESS",
+      "titleKo": "[기고] 협력사에 도면을 요청하기 전에 확인할 것들",
+      "titleEn": "[Column] Before you ask a supplier for drawings",
+      "excerptKo": "기술자료 요구에 필요한 서면과 보관 기간, 폐기 절차를 구매 담당자의 눈높이에서 설명했습니다.",
+      "excerptEn": "A plain guide for purchasing teams on written requests, retention and disposal of technical data.",
+      "bodyKo": "품질 문제를 확인하려고 협력사에 도면을 요청하는 일은 흔합니다. 문제는 이메일 한 통으로 받은 도면이 몇 년 뒤 조사 대상이 될 수 있다는 점입니다.\n\n기술자료를 요구하려면 정당한 사유가 있어야 하고, 요구 목적과 비밀유지에 관한 사항 등을 미리 협의해 서면으로 남겨야 합니다. 받은 자료는 요청한 목적 안에서만 쓰고, 접근할 수 있는 사람을 정해 두어야 합니다.\n\n가장 쉬운 방법은 요청 양식을 하나로 통일하는 것입니다. 목적, 대상, 사용 기간, 반환일을 적는 칸만 있어도 대부분의 분쟁을 예방할 수 있습니다.",
+      "bodyEn": "Asking a supplier for drawings to check a quality issue is routine. The trouble is that a drawing sent in one email can become the subject of an investigation years later.\n\nA request for technical data needs a legitimate reason, and its purpose and confidentiality terms should be agreed and recorded in writing beforehand. Use the material only for that purpose and decide who may see it.\n\nThe simplest step is a single request form. Fields for purpose, item, period of use and return date will prevent most disputes.",
+      "publishedAt": "2026-08-19T09:00:00+09:00",
+      "isFeatured": false,
+      "practices": [
+        "fair-trade"
+      ],
+      "members": [
+        "hyejin-lee",
+        "sungho-kim"
+      ]
+    },
+    {
+      "slug": "interview-debarment-first-week",
+      "category": "PRESS",
+      "titleKo": "[인터뷰] 박민석 파트너 “입찰 제재, 첫 일주일이 결과를 가른다”",
+      "titleEn": "[Interview] Minseok Park: “With debarment, the first week decides the outcome”",
+      "excerptKo": "부정당업자 제재 통지를 받은 기업이 먼저 해야 할 일을 순서대로 설명했습니다.",
+      "excerptEn": "What a company should do, in order, after receiving a debarment notice.",
+      "bodyKo": "박민석 파트너는 건설 전문 매체와의 인터뷰에서 부정당업자 제재 통지를 받은 기업의 대응 순서를 설명했습니다. 그는 “처분이 확정되기 전 의견제출 단계에서 사실관계를 바로잡는 것이 가장 빠르고 비용도 적게 든다”고 말했습니다.\n\n처분이 내려진 뒤에는 예정된 입찰 일정부터 확인해야 합니다. 집행정지는 회복하기 어려운 손해가 있다는 점을 구체적으로 보여야 하므로 매출 자료와 입찰 목록을 바로 정리하는 것이 중요하다고 덧붙였습니다.",
+      "bodyEn": "Partner Minseok Park told a construction publication how companies should respond to a debarment notice. Correcting the facts at the written opinion stage, before a decision is made, is the quickest and least costly step, he said.\n\nOnce an order is issued, check upcoming tenders first. A stay requires concrete proof of harm that is hard to repair, so revenue records and a list of tenders should be prepared at once.",
+      "publishedAt": "2026-04-22T09:00:00+09:00",
+      "isFeatured": false,
+      "practices": [
+        "public-procurement"
+      ],
+      "members": [
+        "minseok-park"
+      ]
+    },
+    {
+      "slug": "newsletter-2026-winter",
+      "category": "NEWSLETTER",
+      "titleKo": "<태윤 조달·공정 리포트> 2026 겨울호 — 연말 정산·하도급 직권조사 핵심 쟁점",
+      "titleEn": "Taeyoon Procurement & Competition Report, Winter 2026: year-end settlement and subcontracting probes",
+      "excerptKo": "연말 대금 정산에서 자주 생기는 실수와 새해 하도급 직권조사에 대비한 점검 항목을 담았습니다.",
+      "excerptEn": "Common year-end payment mistakes and a checklist for subcontracting investigations in the new year.",
+      "bodyKo": "겨울호는 연말에 결제와 정산이 몰리는 구매·계약 담당자를 위해 준비했습니다.\n\n## 이번 호에서 다룬 내용\n\n첫 번째 글은 하도급 대금의 지급 기한을 다시 확인하는 방법을 다룹니다. 검수일과 세금계산서 발행일을 혼동해 지연이자가 생기는 사례가 많았습니다.\n\n두 번째 글은 공공계약의 물가변동 조정 신청 시점을 정리했습니다. 준공대가를 받은 뒤에는 신청이 어려워지므로 연말에 끝나는 계약이라면 지금 확인해야 합니다.\n\n세 번째 글은 직권조사 대비 점검표입니다. 서면 발급, 대금 감액, 기술자료 요구의 세 영역에서 각각 다섯 문항으로 회사의 상태를 확인할 수 있습니다.\n\n정기 소식지는 화면 아래의 구독 신청란에서 받아 보실 수 있습니다.",
+      "bodyEn": "The winter issue is for purchasing and contract teams facing the year-end rush of payments and settlements.\n\n## In this issue\n\nThe first article explains how to recheck subcontract payment deadlines. Late interest often arises from confusing the inspection date with the invoice date.\n\nThe second covers when to request a price adjustment under a public contract. Once final payment is received a request becomes difficult, so check now if your contract ends this year.\n\nThe third is a self-check for ex officio investigations, with five questions each on written contracts, price reductions and technical data.\n\nYou can subscribe with the form at the bottom of this page.",
+      "publishedAt": "2026-12-22T09:00:00+09:00",
+      "isFeatured": true,
+      "practices": [
+        "fair-trade",
+        "public-procurement"
+      ],
+      "members": [
+        "taeyoon-kang",
+        "minseok-park",
+        "hyejin-lee",
+        "jaehoon-oh"
+      ]
+    },
+    {
+      "slug": "newsletter-2026-summer",
+      "category": "NEWSLETTER",
+      "titleKo": "<태윤 조달·공정 리포트> 2026 여름호 — 공기연장 간접비와 유통 거래 점검",
+      "titleEn": "Taeyoon Procurement & Competition Report, Summer 2026: prolongation costs and retail trade",
+      "excerptKo": "장마철 공사 중지에 따른 간접비 청구 요령과 판촉행사 비용 분담 기준을 정리했습니다.",
+      "excerptEn": "How to claim overheads when rain stops work, and how to share the cost of promotions.",
+      "bodyKo": "여름호는 건설 현장과 유통 매장에서 여름마다 되풀이되는 두 가지 문제를 다룹니다.\n\n## 이번 호에서 다룬 내용\n\n장마로 공사가 멈추었다면 중지 지시와 재개 지시를 문서로 받아 두어야 합니다. 현장 유지 인력과 장비 비용을 날짜별로 기록하면 나중에 간접비를 청구할 때 근거가 됩니다.\n\n유통 매장의 여름 판촉행사는 비용을 나누는 약정을 행사 전에 서면으로 맺는 것이 기본입니다. 행사가 끝난 뒤 작성한 약정서는 분쟁이 생겼을 때 도움이 되기 어렵습니다.",
+      "bodyEn": "The summer issue looks at two problems that return every year on building sites and in stores.\n\n## In this issue\n\nIf rain stops work, get both the suspension and the resumption in writing. A daily record of retained staff and equipment supports a later claim for overheads.\n\nFor summer promotions, agree in writing how costs will be shared before the event begins. An agreement written afterwards is of little help in a dispute.",
+      "publishedAt": "2026-06-30T09:00:00+09:00",
+      "isFeatured": false,
+      "practices": [
+        "public-procurement",
+        "fair-trade"
+      ],
+      "members": [
+        "minseok-park",
+        "junho-choi",
+        "jaehoon-oh"
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "slug": "job-attorney",
+      "group": "LAWYER",
+      "titleKo": "공정거래·송무 경력 변호사",
+      "titleEn": "Attorney, competition and litigation",
+      "departmentKo": "공정거래·송무팀",
+      "departmentEn": "Competition & Litigation",
+      "descriptionKo": "공정거래 조사 대응, 과징금 취소소송, 기업 손해배상 사건 수행",
+      "descriptionEn": "Competition investigations, surcharge appeals and commercial damages cases",
+      "requirementsKo": [
+        "변호사 자격 취득 후 3년 이상",
+        "행정소송 또는 공정거래 사건 수행 경험"
+      ],
+      "requirementsEn": [
+        "Three or more years post-qualification, with administrative or competition case experience"
+      ],
+      "deadline": "2027-01-31T23:59:59+09:00",
+      "order": 1
+    },
+    {
+      "slug": "job-expert",
+      "group": "LAWYER",
+      "titleKo": "공공조달 전문위원 / 외국변호사",
+      "titleEn": "Procurement adviser / foreign attorney",
+      "departmentKo": "공공조달팀",
+      "departmentEn": "Public Procurement",
+      "descriptionKo": "입찰공고·계약조건 분석, 해외 발주 사업 계약 검토",
+      "descriptionEn": "Tender and contract analysis, review of overseas public projects",
+      "requirementsKo": [
+        "공공 발주 또는 계약관리 실무 7년 이상, 또는 외국변호사 자격 보유"
+      ],
+      "requirementsEn": [
+        "Seven or more years in public tendering or contract management, or admission abroad"
+      ],
+      "deadline": null,
+      "order": 2
+    },
+    {
+      "slug": "job-staff",
+      "group": "STAFF",
+      "titleKo": "송무 지원 스태프",
+      "titleEn": "Litigation support staff",
+      "departmentKo": "송무지원팀",
+      "departmentEn": "Litigation Support",
+      "descriptionKo": "전자소송 접수와 기일 관리, 사건 기록 정리, 의뢰인 일정 안내",
+      "descriptionEn": "E-filing, deadline management, case files and client scheduling",
+      "requirementsKo": [
+        "법률사무소 근무 경력 1년 이상 우대",
+        "문서 작성 능숙자"
+      ],
+      "requirementsEn": [
+        "One year at a law office preferred, strong document skills"
+      ],
+      "deadline": "2027-01-15T23:59:59+09:00",
+      "order": 3
+    }
+  ],
+  "consultations": [
+    {
+      "referenceNo": "TY-2026-0001",
+      "practice": "public-procurement",
+      "member": "daeun-yoon",
+      "clientName": "최○○ (가상)",
+      "email": "client1@sample.example",
+      "phone": "010-0000-0001",
+      "subject": "지체상금 감액 가능 여부",
+      "message": "물품 납품이 늦어져 지체상금이 공제되었습니다. 감액을 청구할 수 있는지 궁금합니다.",
+      "privacyAgreed": true,
+      "status": "COMPLETED",
+      "adminMemo": "유선 상담 완료. 소 제기 검토 자료 전달.",
+      "createdAt": "2026-12-02T11:15:00+09:00"
+    },
+    {
+      "referenceNo": "TY-2026-0002",
+      "practice": "litigation",
+      "member": "dohyun-jung",
+      "clientName": "박○○ (가상)",
+      "email": "client2@sample.example",
+      "phone": "010-0000-0002",
+      "subject": "공동창업자와의 지분 분쟁",
+      "message": "공동창업자가 주주간계약 위반을 주장하며 지분 매각을 요구하고 있습니다. 대응 방법을 알고 싶습니다.",
+      "privacyAgreed": true,
+      "status": "REVIEWING",
+      "adminMemo": null,
+      "createdAt": "2026-12-15T09:30:00+09:00"
+    },
+    {
+      "referenceNo": "TY-2026-0003",
+      "practice": "fair-trade",
+      "member": "hyejin-lee",
+      "clientName": "김○○ (가상)",
+      "email": "client3@sample.example",
+      "phone": "010-0000-0003",
+      "subject": "하도급 대금 감액 관련 조사 대응",
+      "message": "협력사 단가 인하와 관련해 자료 제출 요청을 받았습니다. 제출 범위와 답변 방향을 상의하고 싶습니다.",
+      "privacyAgreed": true,
+      "status": "REVIEWING",
+      "adminMemo": "이해관계 충돌 확인 완료. 자료 목록 요청함.",
+      "createdAt": "2026-12-21T14:40:00+09:00"
+    },
+    {
+      "referenceNo": "TY-2026-0004",
+      "practice": "corporate",
+      "member": null,
+      "clientName": "이○○ (가상)",
+      "email": "client4@sample.example",
+      "phone": "010-0000-0004",
+      "subject": "투자계약서 검토 요청",
+      "message": "초기 투자 유치를 앞두고 있습니다. 투자자가 보낸 계약서의 우선매수권과 위약벌 조항을 검토받고 싶습니다.",
+      "privacyAgreed": true,
+      "status": "RECEIVED",
+      "adminMemo": null,
+      "createdAt": "2026-12-26T10:05:00+09:00"
+    },
+    {
+      "referenceNo": "TY-2026-0005",
+      "practice": "public-procurement",
+      "member": "minseok-park",
+      "clientName": "홍○○ (가상)",
+      "email": "client5@sample.example",
+      "phone": "010-0000-0005",
+      "subject": "입찰참가자격 제한 사전통지 관련 문의",
+      "message": "발주기관에서 입찰참가자격 제한 사전통지서를 받았습니다. 의견제출 기한이 10일 남았는데 무엇부터 준비해야 하는지 상담을 원합니다.",
+      "privacyAgreed": true,
+      "status": "RECEIVED",
+      "adminMemo": null,
+      "createdAt": "2026-12-28T16:20:00+09:00"
+    }
+  ],
+  "subscribers": [
+    {
+      "email": "legal.team@alpha.example",
+      "locale": "ko",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-23T10:00:00+09:00"
+    },
+    {
+      "email": "purchase@bravo.example",
+      "locale": "ko",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-11T10:00:00+09:00"
+    },
+    {
+      "email": "compliance@charlie.example",
+      "locale": "ko",
+      "status": "ACTIVE",
+      "createdAt": "2026-11-30T10:00:00+09:00"
+    },
+    {
+      "email": "office@delta.example",
+      "locale": "ko",
+      "status": "UNSUBSCRIBED",
+      "createdAt": "2026-10-18T10:00:00+09:00"
+    },
+    {
+      "email": "contract@echo.example",
+      "locale": "ko",
+      "status": "ACTIVE",
+      "createdAt": "2026-09-04T10:00:00+09:00"
+    },
+    {
+      "email": "ceo@foxtrot.example",
+      "locale": "ko",
+      "status": "ACTIVE",
+      "createdAt": "2026-07-22T10:00:00+09:00"
+    },
+    {
+      "email": "tender@golf.example",
+      "locale": "ko",
+      "status": "ACTIVE",
+      "createdAt": "2026-06-30T10:00:00+09:00"
+    },
+    {
+      "email": "admin@hotel.example",
+      "locale": "ko",
+      "status": "ACTIVE",
+      "createdAt": "2026-04-09T10:00:00+09:00"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  html[data-intro='off'] .intro {
+    display: none;
+  }
+  body {
+    @apply bg-white font-sans text-ink-900;
+    font-size: 16px;
+    line-height: 1.7;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+  html[lang='en'] body {
+    @apply font-latin;
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+  h1,
+  h2,
+  h3,
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 2px solid #286E7A;
+    outline-offset: 3px;
+  }
+  .on-dark :focus-visible {
+    outline-color: #9CC3CA;
+  }
+}
+
+@layer components {
+  .wrap {
+    width: 100%;
+    max-width: 1440px;
+    margin-inline: auto;
+    padding-inline: 20px;
+  }
+  @media (min-width: 768px) {
+    .wrap {
+      padding-inline: 40px;
+    }
+  }
+  .num {
+    font-family: theme(fontFamily.latin);
+    font-variant-numeric: tabular-nums;
+  }
+  /* 제목 아래쪽에 깔리는 미스트 틸 하이라이트 바 */
+  .title-bar {
+    background: linear-gradient(#E3ECEE, #E3ECEE) 0 88% / 100% 34% no-repeat;
+    padding-inline: 0.12em;
+    margin-inline-start: -0.12em;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .field {
+    width: 100%;
+    border: 1px solid #DCE2E8;
+    background: #fff;
+    padding: 12px 14px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #111827;
+    border-radius: 0;
+    transition: border-color 0.25s;
+  }
+  .field:hover {
+    border-color: #b6c1cc;
+  }
+  .field:focus {
+    outline: none;
+    border-color: #286E7A;
+    box-shadow: inset 0 0 0 1px #286E7A;
+  }
+  .field[aria-invalid='true'] {
+    border-color: #7A2332;
+  }
+  select.field {
+    appearance: none;
+    padding-inline-end: 40px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23162942' stroke-width='1.5'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+  }
+  .glass {
+    border: 1px solid rgb(255 255 255 / 0.18);
+    background: rgb(15 30 51 / 0.55);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .clamp-2,
+  .clamp-3 {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .clamp-2 {
+    -webkit-line-clamp: 2;
+  }
+  .clamp-3 {
+    -webkit-line-clamp: 3;
+  }
+}
+
+/* 히어로 치수: 워드마크 크기를 기준으로 나머지 여백이 정해집니다. */
+.hero {
+  --gutter: 20px;
+  --word: 18.4vw;
+  --base: max(24px, 3.4svh);
+}
+@media (min-width: 768px) {
+  .hero {
+    --gutter: 40px;
+  }
+}
+@media (min-width: 1024px) {
+  .hero {
+    --word: min(12vw, 25svh);
+    --base: max(36px, 5svh);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    font-size: 11pt;
+  }
+  main {
+    padding-top: 0 !important;
+  }
+  * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

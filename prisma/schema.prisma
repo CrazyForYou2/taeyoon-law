@@ -1,0 +1,238 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum RoleType {
+  LAWYER
+  EXPERT
+}
+
+enum PostCategory {
+  CASE
+  NEWS
+  PRESS
+  NEWSLETTER
+}
+
+enum JobGroup {
+  LAWYER
+  STAFF
+}
+
+enum JobStatus {
+  OPEN
+  CLOSED
+}
+
+enum ConsultationStatus {
+  RECEIVED
+  REVIEWING
+  COMPLETED
+}
+
+enum SubscriberStatus {
+  ACTIVE
+  UNSUBSCRIBED
+}
+
+enum AdminRole {
+  SUPER_ADMIN
+  EDITOR
+}
+
+model PracticeArea {
+  id          String  @id @default(cuid())
+  slug        String  @unique
+  order       Int     @default(0)
+  titleKo     String
+  titleEn     String
+  subtitleKo  String
+  subtitleEn  String
+  summaryKo   String
+  summaryEn   String
+  overviewKo  String  @db.Text
+  overviewEn  String  @db.Text
+  subItemsKo  Json
+  subItemsEn  Json
+  heroImage   String
+  coverImage  String
+  isPublished Boolean @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  members       MemberPracticeArea[]
+  posts         PostPracticeArea[]
+  consultations Consultation[]
+
+  @@index([isPublished, order])
+}
+
+model Member {
+  id               String   @id @default(cuid())
+  slug             String   @unique
+  nameKo           String
+  nameEn           String
+  roleType         RoleType
+  positionKo       String
+  positionEn       String
+  email            String   @unique
+  directTel        String
+  photoUrl         String
+  bioKo            String   @db.Text
+  bioEn            String   @db.Text
+  educationKo      String[]
+  educationEn      String[]
+  careerKo         String[]
+  careerEn         String[]
+  qualificationsKo String[]
+  qualificationsEn String[]
+  order            Int      @default(0)
+  isPublished      Boolean  @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  practices     MemberPracticeArea[]
+  posts         PostMember[]
+  consultations Consultation[]
+
+  @@index([isPublished, roleType, order])
+}
+
+model Post {
+  id          String       @id @default(cuid())
+  slug        String       @unique
+  category    PostCategory
+  titleKo     String
+  titleEn     String
+  excerptKo   String
+  excerptEn   String
+  bodyKo      String       @db.Text
+  bodyEn      String       @db.Text
+  publishedAt DateTime     @default(now())
+  isFeatured  Boolean      @default(false)
+  isPublished Boolean      @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  practices PostPracticeArea[]
+  members   PostMember[]
+
+  @@index([isPublished, category, publishedAt])
+  @@index([isFeatured, publishedAt])
+}
+
+model MemberPracticeArea {
+  memberId       String
+  practiceAreaId String
+  order          Int    @default(0)
+
+  member       Member       @relation(fields: [memberId], references: [id], onDelete: Cascade)
+  practiceArea PracticeArea @relation(fields: [practiceAreaId], references: [id], onDelete: Cascade)
+
+  @@id([memberId, practiceAreaId])
+  @@index([practiceAreaId, order])
+}
+
+model PostPracticeArea {
+  postId         String
+  practiceAreaId String
+  order          Int    @default(0)
+
+  post         Post         @relation(fields: [postId], references: [id], onDelete: Cascade)
+  practiceArea PracticeArea @relation(fields: [practiceAreaId], references: [id], onDelete: Cascade)
+
+  @@id([postId, practiceAreaId])
+  @@index([practiceAreaId, order])
+}
+
+model PostMember {
+  postId   String
+  memberId String
+  order    Int    @default(0)
+
+  post   Post   @relation(fields: [postId], references: [id], onDelete: Cascade)
+  member Member @relation(fields: [memberId], references: [id], onDelete: Cascade)
+
+  @@id([postId, memberId])
+  @@index([memberId, order])
+}
+
+model JobPosting {
+  id             String    @id @default(cuid())
+  slug           String    @unique
+  group          JobGroup
+  titleKo        String
+  titleEn        String
+  departmentKo   String
+  departmentEn   String
+  descriptionKo  String    @db.Text
+  descriptionEn  String    @db.Text
+  requirementsKo String[]
+  requirementsEn String[]
+  attachmentUrl  String?
+  status         JobStatus @default(OPEN)
+  deadline       DateTime?
+  order          Int       @default(0)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([status, group, order])
+}
+
+model Consultation {
+  id                String             @id @default(cuid())
+  referenceNo       String             @unique
+  practiceAreaId    String?
+  preferredMemberId String?
+  clientName        String
+  companyName       String?
+  email             String
+  phone             String
+  subject           String
+  message           String             @db.Text
+  privacyAgreed     Boolean            @default(false)
+  status            ConsultationStatus @default(RECEIVED)
+  adminMemo         String?            @db.Text
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  practiceArea    PracticeArea? @relation(fields: [practiceAreaId], references: [id], onDelete: SetNull)
+  preferredMember Member?       @relation(fields: [preferredMemberId], references: [id], onDelete: SetNull)
+
+  @@index([status, createdAt])
+}
+
+model NewsletterSubscriber {
+  id               String           @id @default(cuid())
+  email            String           @unique
+  locale           String           @default("ko")
+  status           SubscriberStatus @default(ACTIVE)
+  unsubscribeToken String           @unique @default(cuid())
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([status, createdAt])
+}
+
+model AdminUser {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  passwordHash String
+  name         String
+  role         AdminRole @default(SUPER_ADMIN)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

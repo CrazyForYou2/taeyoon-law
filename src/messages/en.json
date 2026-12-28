@@ -1,0 +1,20 @@
+{
+  "brand": {
+    "name": "TAEYOON LAW",
+    "slogan": "Clarity in Complexity. Strategy for Every Case.",
+    "description": "A portfolio site for Taeyoon Law, a fictional firm in competition, corporate, disputes and public procurement."
+  },
+  "meta": {
+    "practice": "Practice",
+    "professionals": "Professionals",
+    "insights": "Insights",
+    "about": "About",
+    "location": "Location",
+    "careers": "Careers",
+    "contact": "Contact us",
+    "search": "Search",
+    "legal": "Legal notice",
+    "disclaimer": "Disclaimer",
+    "privacy": "Privacy policy"
+  }
+}
